@@ -1,0 +1,95 @@
+2025-10-20 00:04:24,511 INFO [zalomain] HTTP GET / from 192.168.100.242 payload=None
+2025-10-20 00:04:24,512 WARNING [zalomain] HTTP exception: 404 The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. from 192.168.100.242
+2025-10-20 00:04:24,512 INFO [zalomain] HTTP GET / -> 404 (192.168.100.242) 0.002s
+2025-10-20 00:04:24,640 INFO [zalomain] HTTP GET /favicon.ico from 192.168.100.242 payload=None
+2025-10-20 00:04:24,641 WARNING [zalomain] HTTP exception: 404 The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. from 192.168.100.242
+2025-10-20 00:04:24,641 INFO [zalomain] HTTP GET /favicon.ico -> 404 (192.168.100.242) 0.001s
+2025-10-20 00:04:53,209 INFO [zalomain] HTTP GET / from 192.168.100.242 payload=None
+2025-10-20 00:04:53,209 WARNING [zalomain] HTTP exception: 404 The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. from 192.168.100.242
+2025-10-20 00:04:53,210 INFO [zalomain] HTTP GET / -> 404 (192.168.100.242) 0.001s
+2025-10-20 00:06:32,032 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<missing>
+2025-10-20 00:06:32,032 WARNING [zalomain] Auth failed for key=None from 127.0.0.1
+2025-10-20 00:06:32,032 WARNING [zalomain] HTTP exception: 403 Invalid auth_key from 127.0.0.1
+2025-10-20 00:06:32,032 INFO [zalomain] HTTP POST /api/send -> 403 (127.0.0.1) 0.011s
+2025-10-20 00:07:50,985 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:07:50,985 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:07:51,185 ERROR [zalomain] Failed to send message to user 2396743223051489680 (phone=0814209239)
+Traceback (most recent call last):
+  File "d:\PrjCode\nxb\zalomain.py", line 219, in send_message
+    logger.warning("User not found for phone %s", recipient)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\PrjCode\nxb\zlapi\_client.py", line 2509, in sendMessage
+    "message": message.text,
+               ^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'text'
+2025-10-20 00:07:51,185 WARNING [zalomain] HTTP exception: 500 Failed to send message from 127.0.0.1
+2025-10-20 00:07:51,187 INFO [zalomain] HTTP POST /api/send -> 500 (127.0.0.1) 0.205s
+2025-10-20 00:10:04,350 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '0814209239', 'linkgroup': '<complex>', 'message': 'Hôm nay là ngày 20/10 – ngày dành riêng cho những người con gái tuyệt vời nhất. Và với anh, người đặc biệt nhất chính là em.', 'auth_key': 'ryan9191'}
+2025-10-20 00:10:04,351 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:10:04,351 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:10:04,731 ERROR [zalomain] Send returned no mid for user 2396743223051489680 (phone=0814209239)
+2025-10-20 00:10:04,731 WARNING [zalomain] HTTP exception: 500 Failed to send message from 127.0.0.1
+2025-10-20 00:10:04,732 INFO [zalomain] HTTP POST /api/send -> 500 (127.0.0.1) 0.382s
+2025-10-20 00:11:22,281 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '0814209239', 'linkgroup': '<complex>', 'message': 'Hôm nay là ngày 20/10 – ngày dành riêng cho những người con gái tuyệt vời nhất. Và với anh, người đặc biệt nhất chính là em.', 'auth_key': 'ryan9191'}
+2025-10-20 00:11:22,285 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:11:22,286 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:11:22,672 ERROR [zalomain] Send returned no mid for user 2396743223051489680 (phone=0814209239)
+2025-10-20 00:11:22,672 WARNING [zalomain] HTTP exception: 500 Failed to send message from 127.0.0.1
+2025-10-20 00:11:22,673 INFO [zalomain] HTTP POST /api/send -> 500 (127.0.0.1) 0.393s
+2025-10-20 00:11:40,165 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '0814209239', 'linkgroup': '<complex>', 'message': 'Hôm nay là ngày 20/10 – ngày dành riêng cho những người con gái tuyệt vời nhất. Và với anh, người đặc biệt nhất chính là em.', 'auth_key': 'ryan9191'}
+2025-10-20 00:11:40,166 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:11:40,166 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:12:11,206 ERROR [zalomain] Send returned no mid for user 2396743223051489680 (phone=0814209239)
+2025-10-20 00:12:11,207 WARNING [zalomain] HTTP exception: 500 Failed to send message from 127.0.0.1
+2025-10-20 00:12:11,208 INFO [zalomain] HTTP POST /api/send -> 500 (127.0.0.1) 31.043s
+2025-10-20 00:12:26,379 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '0814209239', 'linkgroup': '<complex>', 'message': 'Hôm nay là ngày 20/10 – ngày dành riêng cho những người con gái tuyệt vời nhất. Và với anh, người đặc biệt nhất chính là em.', 'auth_key': 'ryan9191'}
+2025-10-20 00:12:26,380 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:12:26,381 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:12:29,900 INFO [zalomain] Message sent successfully: mid=None target=0814209239 requester=127.0.0.1
+2025-10-20 00:12:31,477 INFO [zalomain] HTTP POST /api/send -> 200 (127.0.0.1) 5.098s
+2025-10-20 00:12:53,248 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '<complex>', 'linkgroup': 'https://zalo.me/g/njzzjj979', 'message': 'Hello!', 'auth_key': 'ryan9191'}
+2025-10-20 00:12:53,248 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:12:53,249 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:12:53,441 WARNING [zalomain] Group not found for link https://zalo.me/g/njzzjj979
+2025-10-20 00:12:53,441 WARNING [zalomain] HTTP exception: 404 Group not found from 127.0.0.1
+2025-10-20 00:12:53,442 INFO [zalomain] HTTP POST /api/send -> 404 (127.0.0.1) 0.194s
+2025-10-20 00:14:53,146 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '<complex>', 'linkgroup': 'https://zalo.me/g/njzzjj979', 'message': '1', 'auth_key': 'ryan9191'}
+2025-10-20 00:14:53,147 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:14:53,147 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:15:38,116 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '<complex>', 'linkgroup': 'https://zalo.me/g/njzzjj979', 'message': '1', 'auth_key': 'ryan9191'}
+2025-10-20 00:15:38,117 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:15:38,118 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:15:44,037 INFO [zalomain] Message sent successfully: mid=None target=https://zalo.me/g/njzzjj979 requester=127.0.0.1
+2025-10-20 00:15:44,037 INFO [zalomain] HTTP POST /api/send -> 200 (127.0.0.1) 5.921s
+2025-10-20 00:17:39,372 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '<complex>', 'linkgroup': 'https://zalo.me/g/njzzjj979', 'message': '1', 'auth_key': 'ryan9191'}
+2025-10-20 00:17:39,373 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:17:39,373 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:17:42,440 INFO [zalomain] Message sent successfully: mid=None target=https://zalo.me/g/njzzjj979 requester=127.0.0.1
+2025-10-20 00:17:42,440 INFO [zalomain] HTTP POST /api/send -> 200 (127.0.0.1) 3.068s
+2025-10-20 00:18:01,593 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '<complex>', 'linkgroup': 'https://zalo.me/g/njzzjj979', 'message': '1', 'auth_key': 'ryan9191'}
+2025-10-20 00:18:01,594 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:18:01,594 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:18:01,770 INFO [zalomain] Message sent successfully: mid=7134442756405 target=https://zalo.me/g/njzzjj979 requester=127.0.0.1
+2025-10-20 00:18:01,771 INFO [zalomain] HTTP POST /api/send -> 200 (127.0.0.1) 0.178s
+2025-10-20 00:19:43,363 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '<complex>', 'linkgroup': 'https://zalo.me/g/njzzjj979', 'message': '123123123123', 'auth_key': 'ryan9191'}
+2025-10-20 00:19:43,363 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-20 00:19:43,364 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-20 00:19:43,558 INFO [zalomain] Message sent successfully: mid=7134444013208 target=https://zalo.me/g/njzzjj979 requester=127.0.0.1
+2025-10-20 00:19:43,558 INFO [zalomain] HTTP POST /api/send -> 200 (127.0.0.1) 0.195s
+2025-10-20 11:22:52,749 INFO [zalomain] HTTP GET / from 127.0.0.1 payload=None
+2025-10-20 11:22:52,749 WARNING [zalomain] HTTP exception: 404 The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. from 127.0.0.1
+2025-10-20 11:22:52,750 INFO [zalomain] HTTP GET / -> 404 (127.0.0.1) 0.002s
+2025-10-20 11:22:52,788 INFO [zalomain] HTTP GET /favicon.ico from 127.0.0.1 payload=None
+2025-10-20 11:22:52,789 WARNING [zalomain] HTTP exception: 404 The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. from 127.0.0.1
+2025-10-20 11:22:52,789 INFO [zalomain] HTTP GET /favicon.ico -> 404 (127.0.0.1) 0.001s
+2025-10-20 11:23:11,984 INFO [zalomain] HTTP GET / from 10.21.13.72 payload=None
+2025-10-20 11:23:11,985 WARNING [zalomain] HTTP exception: 404 The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. from 10.21.13.72
+2025-10-20 11:23:11,985 INFO [zalomain] HTTP GET / -> 404 (10.21.13.72) 0.001s
+2025-10-20 11:23:12,013 INFO [zalomain] HTTP GET /favicon.ico from 10.21.13.72 payload=None
+2025-10-20 11:23:12,014 WARNING [zalomain] HTTP exception: 404 The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. from 10.21.13.72
+2025-10-20 11:23:12,014 INFO [zalomain] HTTP GET /favicon.ico -> 404 (10.21.13.72) 0.001s
+2025-10-21 08:36:38,153 INFO [zalomain] HTTP POST /api/send from 127.0.0.1 payload={'sdt': '0376808424', 'message': 'Xin chào từ Postman', 'auth_key': 'ryan9191'}
+2025-10-21 08:36:38,154 INFO [zalomain] Auth attempt from 127.0.0.1 using key=<present>
+2025-10-21 08:36:38,154 INFO [zalomain] Auth success for request from 127.0.0.1
+2025-10-21 08:36:39,576 INFO [zalomain] Message sent successfully: mid=7138883290807 target=0376808424 requester=127.0.0.1
+2025-10-21 08:36:39,577 INFO [zalomain] HTTP POST /api/send -> 200 (127.0.0.1) 1.425s
